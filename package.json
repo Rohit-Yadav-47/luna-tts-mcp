@@ -1,0 +1,23 @@
+{
+  "name": "inworld-tts-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for InWorld AI Text-to-Speech API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --inspect index.js"
+  },
+  "keywords": [
+    "mcp",
+    "inworld",
+    "tts",
+    "text-to-speech",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
